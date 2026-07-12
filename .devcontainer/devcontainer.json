@@ -1,0 +1,11 @@
+{
+    "name": "Kali Linux",
+    "image": "docker.io/kalilinux/kali-rolling:latest",
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:1": {
+            "configureZshAsDefaultShell": true
+        }
+    },
+    "postCreateCommand": "apt-get update && apt-get install -y kali-linux-headless",
+    "remoteUser": "root"
+}
